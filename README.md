@@ -1,5 +1,11 @@
 # StockSense
 
+## Live app and project guide
+
+- [Open the published Vercel app](https://stocksense-six-mu.vercel.app/)
+- [Download the Word project report](./docs/project-report.docx?raw=true)
+
+
 Developed by Mr E HEMANATHAN
 
 Track synthetic small-retail stock and review suggested reorder quantities.
